@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 
-import "leaflet/dist/leaflet.css"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/sonner"
